@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       URL: ${{ vars.URL }}
+      TESTOMATIO: ${{ secrets.TESTOMATIO }}
     steps:
     - uses: actions/checkout@v7
     - uses: actions/setup-node@v7
